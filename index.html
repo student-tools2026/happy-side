@@ -1,0 +1,104 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For You ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="hearts"></div>
+
+  <div class="container">
+
+    <!-- Screen 1 -->
+    <section class="screen active">
+      <div class="card">
+        <h1>Heyy... ek minute 🥺❤️</h1>
+        <p>Mujhe tumse ek chhoti si baat kehni hai...</p>
+        <button onclick="nextScreen()">Click Me 💌</button>
+      </div>
+    </section>
+
+    <!-- Screen 2 -->
+    <section class="screen">
+      <div class="card">
+        <img src="image/photo.jpg.jpeg" alt="Photo">
+        <h2>Smile Please 😊❤️</h2>
+        <p>
+          Tum jab smile karti ho na,<br>
+          sach me bahut pyari lagti ho 🥹💕
+        </p>
+        <button onclick="nextScreen()">Next 💗</button>
+      </div>
+    </section>
+
+    <!-- Screen 3 -->
+    <section class="screen">
+      <div class="card">
+        <img src="image/photo1.jpg.jpeg" alt="Photo">
+        <h2>Happy Please ❤️</h2>
+        <p>
+          Mujhe bas itna chahiye ki<br>
+          tum hamesha khush raho 🫶
+        </p>
+        <button onclick="nextScreen()">Next 🌸</button>
+      </div>
+    </section>
+
+    <!-- Screen 4 -->
+    <section class="screen">
+      <div class="card">
+        <img src="image/photo3.jpg.jpeg" alt="Photo">
+        <h2>No Sad Face 🥺</h2>
+        <p>
+          Aise udaas bilkul achhi nahi lagti...<br>
+          thoda sa smile kar do na 😚❤️
+        </p>
+        <button onclick="nextScreen()">Next ✨</button>
+      </div>
+    </section>
+
+    <!-- Screen 5 -->
+    <section class="screen">
+      <div class="card">
+        <img src="image/photo4.jpg.jpeg" alt="Photo">
+        <h2>Your Smile Is My Favourite 💕</h2>
+        <p>
+          Bas aise hi smile karti rehna,<br>
+          kyunki tumhari smile bahut special hai ❤️
+        </p>
+        <button onclick="nextScreen()">One More 💌</button>
+      </div>
+    </section>
+
+    <!-- Final Screen -->
+    <section class="screen">
+      <div class="card final-card">
+        <div class="big-heart">❤️</div>
+
+        <h1>Promise Karo 🥺💕</h1>
+
+        <p>
+          Chahe kuch bhi ho...<br><br>
+          apni ye cute si smile kabhi mat khona ❤️
+          <br><br>
+          Khush raha karo please 🫶
+        </p>
+
+        <button onclick="showLove()">I Promise ❤️</button>
+
+        <h2 id="loveMessage"></h2>
+
+        <button class="restart" onclick="restart()">Restart ↻</button>
+      </div>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
